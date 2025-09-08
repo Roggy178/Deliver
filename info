@@ -1,0 +1,217 @@
+roggybrew-site/
+├─ index.html              # RU главная
+├─ en/index.html           # EN главная
+├─ styles/
+│  ├─ main.css
+│  └─ fonts.css
+├─ scripts/
+│  └─ age-gate.js
+├─ assets/
+│  ├─ images/
+│  │  ├─ hero.webp
+│  │  ├─ zodiac-aries.webp
+│  │  └─ logo.svg
+│  └─ fonts/
+│     ├─ YourSans-Variable.woff2
+│     └─ YourSerif-Variable.woff2
+├─ manifest.webmanifest
+├─ robots.txt
+├─ sitemap.xml
+└─ CNAME                   # добавится, если подключишь домен
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roggybrew — мифическое ремесленное пиво</title>
+  <meta name="description" content="Roggybrew — зодиакальная серия крафтового пива. Символика, элементы, архетипы. Сделано с характером.">
+  <link rel="preload" href="/assets/fonts/YourSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/YourSerif-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles/fonts.css">
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Roggybrew — мифическое ремесленное пиво">
+  <meta property="og:description" content="Зодиакальная серия, символика и вкус.">
+  <meta property="og:image" content="https://roggybrew.com/assets/images/hero.webp">
+  <meta name="theme-color" content="#111111">
+</head>
+<body data-theme="void">
+  <header class="site-header">
+    <a class="brand" href="/"><img src="/assets/images/logo.svg" alt="Roggybrew" /></a>
+    <nav class="site-nav">
+      <a href="#zodiac">Зодиак</a>
+      <a href="#story">История</a>
+      <a href="#stockists">Где купить</a>
+      <a href="/en/">EN</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <picture>
+        <source srcset="/assets/images/hero.webp" type="image/webp">
+        <img src="/assets/images/hero.webp" alt="Roggybrew — зодиакальная серия">
+      </picture>
+      <div class="hero-text">
+        <h1>Roggybrew</h1>
+        <p>Мифы. Архетипы. Вкус. Каждая бутылка — знак, стихия и история.</p>
+      </div>
+    </section>
+
+    <section id="zodiac" class="zodiac">
+      <h2>Зодиакальная серия</h2>
+      <ul class="grid">
+        <li class="card">
+          <img src="/assets/images/zodiac-aries.webp" alt="Овен — огонь, смелость">
+          <h3>Овен</h3>
+          <p>Огонь и прямота. Яркий хмелевой профиль, сухая горчинка, аромат цитруса.</p>
+          <p class="meta">ABV 6.2% • IBU 48 • Стихия: Огонь</p>
+        </li>
+        <!-- Повтори карточки для всех 12 знаков -->
+      </ul>
+    </section>
+
+    <section id="story" class="story">
+      <h2>История и символика</h2>
+      <p>Roggybrew — это синтез ремесленного пивоварения и символического брендинга. Мы работаем с архетипами, стихиями и созвездиями, превращая визуальные коды в вкусовой опыт.</p>
+    </section>
+
+    <section id="stockists" class="stockists">
+      <h2>Где купить</h2>
+      <p>Мы не осуществляем онлайн‑продажи. Ищите Roggybrew у локальных ритейлеров и в барах-партнёрах.</p>
+      <ul>
+        <li><strong>Карлайл, Пенсильвания:</strong> — добавь адреса/партнёров</li>
+        <li><strong>Онлайн‑карта:</strong> скоро</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Roggybrew. 21+. Пейте ответственно.</p>
+    <a href="/policy.html">Политика</a>
+  </footer>
+
+  <div id="age-gate" class="age-gate hidden" role="dialog" aria-modal="true">
+    <div class="age-gate__card">
+      <h2>Вам уже исполнился 21 год?</h2>
+      <div class="age-gate__actions">
+        <button id="age-yes">Да</button>
+        <button id="age-no">Нет</button>
+      </div>
+      <p class="age-gate__note">Продолжая, вы подтверждаете, что вам 21+.</p>
+    </div>
+  </div>
+
+  <script src="/scripts/age-gate.js" defer></script>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roggybrew — mythic craft beer</title>
+  <meta name="description" content="Roggybrew zodiac series. Archetypes, elements, taste.">
+  <link rel="stylesheet" href="/styles/fonts.css">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body data-theme="void">
+  <header class="site-header">
+    <a class="brand" href="/en/"><img src="/assets/images/logo.svg" alt="Roggybrew" /></a>
+    <nav class="site-nav">
+      <a href="#zodiac">Zodiac</a>
+      <a href="#story">Story</a>
+      <a href="#stockists">Stockists</a>
+      <a href="/">RU</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Roggybrew</h1>
+      <p>Myths. Archetypes. Taste. Each bottle is a sign, an element, a story.</p>
+    </section>
+    <!-- Mirror content -->
+  </main>
+  <footer class="site-footer">
+    <p>© Roggybrew. 21+. Drink responsibly.</p>
+  </footer>
+  <script src="/scripts/age-gate.js" defer></script>
+</body>
+</html>
+@font-face {
+  font-family: 'RoggySans';
+  src: url('/assets/fonts/YourSans-Variable.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'RoggySerif';
+  src: url('/assets/fonts/YourSerif-Variable.woff2') format('woff2-variations');
+  font-weight: 300 900;
+  font-display: swap;
+}
+:root { --bg:#0b0b0b; --fg:#eae6df; --acc:#ff4d3d; --muted:#8b857b; }
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);}
+body{font-family:RoggySans,system-ui,sans-serif;line-height:1.45}
+a{color:var(--fg);text-decoration:none}
+.site-header,.site-footer{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;border-bottom:1px solid #222}
+.site-footer{border-top:1px solid #222;border-bottom:none}
+.brand img{height:28px}
+.site-nav a{margin-left:16px;opacity:.9}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding:48px 24px}
+.hero h1{font-family:RoggySerif,serif;font-size:64px;letter-spacing:.5px;margin:0}
+.hero p{max-width:48ch;color:var(--muted)}
+.zodiac{padding:24px}
+.zodiac h2,.story h2,.stockists h2{font-family:RoggySerif,serif;margin:8px 0 12px}
+.grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:0;margin:0}
+.card{background:#111;border:1px solid #1f1f1f;border-radius:12px;overflow:hidden;padding:12px}
+.card img{width:100%;height:auto;border-radius:8px}
+.card .meta{font-size:12px;color:#9b948a}
+.site-footer p,.site-footer a{font-size:12px;color:#9b948a}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+/* age-gate */
+.age-gate{position:fixed;inset:0;background:rgba(0,0,0,.78);display:grid;place-items:center;z-index:1000}
+.age-gate.hidden{display:none}
+.age-gate__card{background:#111;border:1px solid #2a2a2a;border-radius:16px;padding:20px;max-width:360px}
+.age-gate__actions{display:flex;gap:12px;margin:12px 0}
+.age-gate__actions button{flex:1;padding:10px 12px;border-radius:8px;border:1px solid #333;background:#1a1a1a;color:#eee;cursor:pointer}
+.age-gate__actions button:hover{background:#222}
+(function(){
+  const KEY = 'roggy_age_verified';
+  const gate = document.getElementById('age-gate');
+  const yes = document.getElementById('age-yes');
+  const no = document.getElementById('age-no');
+
+  function show(){ gate.classList.remove('hidden'); document.body.style.overflow='hidden'; }
+  function hide(){ gate.classList.add('hidden'); document.body.style.overflow=''; }
+
+  if (localStorage.getItem(KEY) !== 'yes') show();
+
+  yes?.addEventListener('click', () => {
+    localStorage.setItem(KEY, 'yes'); hide();
+  });
+
+  no?.addEventListener('click', () => {
+    window.location.href = 'https://www.responsibility.org/';
+  });
+})();
+User-agent: *
+Allow: /
+Sitemap: https://roggybrew.com/sitemap.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://roggybrew.com/</loc></url>
+  <url><loc>https://roggybrew.com/en/</loc></url>
+</urlset>
+{
+  "name": "Roggybrew",
+  "short_name": "Roggybrew",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#111111",
+  "icons": [
+    { "src": "/assets/images/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
